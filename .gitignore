@@ -11,3 +11,5 @@ coverage/
 /out
 /.next
 /target
+
+.agent.md
